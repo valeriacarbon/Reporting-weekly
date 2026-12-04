@@ -1,15 +1,15 @@
 {
-  "week_label": "Nov 26 \u2013 Dec 3, 2026",
-  "prev_week_label": "Nov 19 \u2013 26, 2026",
-  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-04 (window Nov 27 - Dec 3, 2026). Followers/Posts/Engagement/Views are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields. Westminster Club had zero real posts published in this window (all its scheduled posts for the week fell on Nov 26 or earlier, outside this run's own window) -- confirmed by checking its full getScheduledPosts list, not a data gap.\n\nGBP WINDOW ADVANCED SAME-DAY (2026-12-04): Val reported the GBP sync had been manually refreshed up through Nov 26 ('tienes todo hasta el 26 de noviembre'). Per standing policy this was re-verified live before acting, not trusted on her word alone -- individual GMEV18 pulls across all 13 GBP-connected properties confirmed 7/7 complete daily rows for Nov 20-26, 2026 (pulled twice, independently, both times complete). GBP_CURRENT advances to Nov 20-26, 2026; GBP_PRIOR becomes Nov 13-19, 2026 (reusing that window's already-verified totals as-is). All GBP-derived figures were recomputed: google_business, gbp_by_property (13 properties), the Google Business component of views_channels/views_by_channel/kpis.views for every GBP property, and the GBP clicks component of engagement_by_channel/kpis.engagement. Non-GBP channel data (Facebook/Instagram/TikTok) for this week's report is untouched by this correction. Per-property views deltas are recomputed against the prior published weekly file (week-2026-11-26.json), not against this same-week file's own prior reading.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading (which itself covered Nov 18-27), deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file.\n\nCORRECTION (2026-12-04, same day): Val flagged that GBP posts_published must also count posts published directly to Google Business Profile, bypassing Metricool's scheduler/planner entirely -- these don't appear in getScheduledPosts at all (a known structural blind spot, see AUTOMATION.md), but Metricool's individual-posts analytics connector (GMPO01) does capture them. Re-checked GMPO01 for all 13 GBP properties over Nov 19-27 (buffer both sides of the Nov 20-26 window), correcting for GMPO01's confirmed -1 day mislabeling (real date = GMPO01 date + 1 day), and cross-referencing against the getScheduledPosts-sourced count already in this file. Found 3 posts published direct-to-Google that getScheduledPosts missed: Lakeside/Lakeview +1 (real Nov 25, 2026) and Claxton Pointe & Pecan Ridge +2 (real Nov 23 and Nov 25, 2026) -- confirmed stable on an identical repeat pull. GBP posts_published for Nov 20-26, 2026 corrected from 7 to 10; gbp_by_property updated for both properties. Reach/clicks totals were already correct (those come from the evolution connector, which counts all activity regardless of posting origin) -- only the post *count* was undercounted.",
+  "week_label": "Nov 26 – Dec 3, 2026",
+  "prev_week_label": "Nov 19 – 26, 2026",
+  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-04 (window Nov 27 - Dec 3, 2026). Followers/Posts/Engagement/Views are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields. Westminster Club had zero real posts published in this window (all its scheduled posts for the week fell on Nov 26 or earlier, outside this run's own window) -- confirmed by checking its full getScheduledPosts list, not a data gap.\n\nGBP WINDOW ADVANCED SAME-DAY (2026-12-04): Val reported the GBP sync had been manually refreshed up through Nov 26 ('tienes todo hasta el 26 de noviembre'). Per standing policy this was re-verified live before acting, not trusted on her word alone -- individual GMEV18 pulls across all 13 GBP-connected properties confirmed 7/7 complete daily rows for Nov 20-26, 2026 (pulled twice, independently, both times complete). GBP_CURRENT advances to Nov 20-26, 2026; GBP_PRIOR becomes Nov 13-19, 2026 (reusing that window's already-verified totals as-is). All GBP-derived figures were recomputed: google_business, gbp_by_property (13 properties), the Google Business component of views_channels/views_by_channel/kpis.views for every GBP property, and the GBP clicks component of engagement_by_channel/kpis.engagement. Non-GBP channel data (Facebook/Instagram/TikTok) for this week's report is untouched by this correction. Per-property views deltas are recomputed against the prior published weekly file (week-2026-11-26.json), not against this same-week file's own prior reading.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading (which itself covered Nov 18-27), deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file.\n\nCORRECTION (2026-12-04, same day): Val flagged that GBP posts_published must also count posts published directly to Google Business Profile, bypassing Metricool's scheduler/planner entirely -- these don't appear in getScheduledPosts at all (a known structural blind spot, see AUTOMATION.md), but Metricool's individual-posts analytics connector (GMPO01) does capture them. Re-checked GMPO01 for all 13 GBP properties over Nov 19-27 (buffer both sides of the Nov 20-26 window), correcting for GMPO01's confirmed -1 day mislabeling (real date = GMPO01 date + 1 day), and cross-referencing against the getScheduledPosts-sourced count already in this file. Found 3 posts published direct-to-Google that getScheduledPosts missed: Lakeside/Lakeview +1 (real Nov 25, 2026) and Claxton Pointe & Pecan Ridge +2 (real Nov 23 and Nov 25, 2026) -- confirmed stable on an identical repeat pull. GBP posts_published for Nov 20-26, 2026 corrected from 7 to 10; gbp_by_property updated for both properties. Reach/clicks totals were already correct (those come from the evolution connector, which counts all activity regardless of posting origin) -- only the post *count* was undercounted.\n\nPOSTS CORRECTION (2026-12-04): Metricool posts-connector audit for Nov 27 - Dec 3 (TikTok TKPO, GMB posts connector +1-day shift cross-checked with GMEV17) found 7 published posts the planner (getScheduledPosts) didn't list: TikTok -- Lakeside/Lakeview +1 (Dec 1 'We got this covered!'), Westminster Club +2 (Nov 30 'At least they try', Dec 1 'They'll never find it this time'), Capri Palms +1 (Nov 30 'taking trash out = blue job'); Google Business (direct to Google) -- Claxton Pointe & Pecan Ridge +2 (Nov 27, Dec 2), Residences at the Overlook +1 (Dec 2). posts 46 -> 53 (TikTok 12 -> 16, Google Business 8 -> 11). Planner failures not published this week: Lamar Lofts IG (Dec 3, media not ready), The Landings TikTok (Dec 3, PNG not allowed).",
   "kpis": {
     "followers": {
       "current": 2748,
       "delta": 19
     },
     "posts": {
-      "current": 46,
-      "delta": -31
+      "current": 53,
+      "delta": -24
     },
     "engagement": {
       "current": 1561,
@@ -62,7 +62,7 @@
     },
     {
       "channel": "TikTok",
-      "current": 12
+      "current": 16
     },
     {
       "channel": "Instagram",
@@ -70,7 +70,7 @@
     },
     {
       "channel": "Google Business",
-      "current": 8
+      "current": 11
     }
   ],
   "views_by_channel": [
@@ -282,12 +282,12 @@
         "delta": 2
       },
       "posts": {
-        "current": 3
+        "current": 4
       },
       "posts_channels": {
         "Facebook": 1,
         "Instagram": 1,
-        "TikTok": 1
+        "TikTok": 2
       },
       "engagement": {
         "current": 14,
@@ -431,9 +431,11 @@
         "delta": 2
       },
       "posts": {
-        "current": 0
+        "current": 2
       },
-      "posts_channels": {},
+      "posts_channels": {
+        "TikTok": 2
+      },
       "engagement": {
         "current": 116,
         "delta": 85
@@ -456,12 +458,13 @@
         "delta": 1
       },
       "posts": {
-        "current": 6
+        "current": 8
       },
       "posts_channels": {
         "Facebook": 2,
         "Instagram": 2,
-        "TikTok": 2
+        "TikTok": 2,
+        "Google Business": 2
       },
       "engagement": {
         "current": 9,
@@ -579,13 +582,13 @@
         "delta": 2
       },
       "posts": {
-        "current": 4
+        "current": 5
       },
       "posts_channels": {
         "Facebook": 1,
         "Instagram": 1,
         "TikTok": 1,
-        "Google Business": 1
+        "Google Business": 2
       },
       "engagement": {
         "current": 2,
@@ -671,9 +674,11 @@
         "delta": 2
       },
       "posts": {
-        "current": 0
+        "current": 1
       },
-      "posts_channels": {},
+      "posts_channels": {
+        "TikTok": 1
+      },
       "engagement": {
         "current": 102,
         "delta": 2
@@ -912,8 +917,8 @@
     ],
     "note": "No new GA4 export received this week for Google Business URL Tracking -- numbers carried forward unchanged from last week's reading (Nov 18-27 window)."
   },
-  "gbp_window_label": "Nov 19 \u2013 26, 2026",
-  "gbp_prev_window_label": "Nov 12 \u2013 19, 2026",
+  "gbp_window_label": "Nov 19 – 26, 2026",
+  "gbp_prev_window_label": "Nov 12 – 19, 2026",
   "gbp_window": {
     "current": {
       "start": "2026-11-20",
@@ -923,5 +928,17 @@
       "start": "2026-11-13",
       "end": "2026-11-19"
     }
+  },
+  "top_content": {
+    "property": "The Kenzie",
+    "channel": "TikTok",
+    "type": "Video · 5 sec · Nov 27",
+    "description": "Window view of the trees with the hook “trees out the window, 280 two minutes away” — nature + quick commute, pointing to the website.",
+    "stats": "1,578 views · 24 interactions (22 likes, 2 shares)",
+    "views": 1578,
+    "interactions": 24,
+    "thumbnail": "https://static.metricool.com/tkvideocovers/202611/6150098-7713021390810598663.jpg",
+    "link": "https://www.tiktok.com/@thekenzieapts/video/7713021390810598663",
+    "source": "Metricool posts connectors, all 14 properties, Nov 27 - Dec 3: post with the most views + interactions across the portfolio (pulled 2026-12-04)"
   }
 }
