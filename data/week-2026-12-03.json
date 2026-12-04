@@ -940,5 +940,439 @@
     "thumbnail": "https://static.metricool.com/tkvideocovers/202611/6150098-7713021390810598663.jpg",
     "link": "https://www.tiktok.com/@thekenzieapts/video/7713021390810598663",
     "source": "Metricool posts connectors, all 14 properties, Nov 27 - Dec 3: post with the most views + interactions across the portfolio (pulled 2026-12-04)"
+  },
+  "organic_links": {
+    "window_label": "Nov 26 – Dec 3, 2026",
+    "note": "GA4 'Organic Links Performance' export (Organic_Links_Performance_19.pdf) shared by Val 2026-12-04, window Nov 26 – Dec 3, 2026. Used only by the Organic Brief. Metric names are GA4's: Views, Sessions, Engaged sessions, Key events (key events are NOT leads). 'No data' = 0. Rows recorded exactly as printed (Looker row counter ignored, per Val). GA4 'Aztec Villa' rows are NOT counted (Capri Palms only posts on TikTok).",
+    "sources": {
+      "fbgp": {
+        "ga4_source": "fbgroups / organic",
+        "views": 56,
+        "sessions": 31,
+        "engaged_sessions": 18,
+        "key_events": 0,
+        "by_property": [
+          {
+            "name": "Lakeside/Lakeview",
+            "views": 2,
+            "sessions": 2,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Benton",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "The Lamar Lofts",
+            "views": 2,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Landings at North Ingleside",
+            "views": 6,
+            "sessions": 5,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Kenzie",
+            "views": 4,
+            "sessions": 3,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Westminster Club",
+            "views": 11,
+            "sessions": 6,
+            "engaged_sessions": 5,
+            "key_events": 0
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 2,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Berry Falls",
+            "views": 7,
+            "sessions": 3,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Ingleside Terrace",
+            "views": 4,
+            "sessions": 3,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Hills at Hoover",
+            "views": 14,
+            "sessions": 6,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Residences at the Overlook",
+            "views": 4,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Santa Fe",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Villa Siena",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Capri Palms",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          }
+        ]
+      },
+      "gmb": {
+        "ga4_source": "GMB / organic + GMB / GMB",
+        "views": 1310,
+        "sessions": 523,
+        "engaged_sessions": 380,
+        "key_events": 17,
+        "by_property": [
+          {
+            "name": "Lakeside/Lakeview",
+            "views": 11,
+            "sessions": 9,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Benton",
+            "views": 60,
+            "sessions": 27,
+            "engaged_sessions": 20,
+            "key_events": 2
+          },
+          {
+            "name": "The Lamar Lofts",
+            "views": 92,
+            "sessions": 35,
+            "engaged_sessions": 29,
+            "key_events": 2
+          },
+          {
+            "name": "The Landings at North Ingleside",
+            "views": 20,
+            "sessions": 11,
+            "engaged_sessions": 3,
+            "key_events": 1
+          },
+          {
+            "name": "The Kenzie",
+            "views": 13,
+            "sessions": 10,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Westminster Club",
+            "views": 41,
+            "sessions": 25,
+            "engaged_sessions": 18,
+            "key_events": 0
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 92,
+            "sessions": 35,
+            "engaged_sessions": 29,
+            "key_events": 2
+          },
+          {
+            "name": "Berry Falls",
+            "views": 214,
+            "sessions": 76,
+            "engaged_sessions": 56,
+            "key_events": 4
+          },
+          {
+            "name": "Ingleside Terrace",
+            "views": 108,
+            "sessions": 42,
+            "engaged_sessions": 30,
+            "key_events": 0
+          },
+          {
+            "name": "Hills at Hoover",
+            "views": 158,
+            "sessions": 63,
+            "engaged_sessions": 44,
+            "key_events": 0
+          },
+          {
+            "name": "Residences at the Overlook",
+            "views": 87,
+            "sessions": 37,
+            "engaged_sessions": 32,
+            "key_events": 2
+          },
+          {
+            "name": "Santa Fe",
+            "views": 124,
+            "sessions": 56,
+            "engaged_sessions": 37,
+            "key_events": 2
+          },
+          {
+            "name": "Villa Siena",
+            "views": 290,
+            "sessions": 97,
+            "engaged_sessions": 80,
+            "key_events": 2
+          },
+          {
+            "name": "Capri Palms",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          }
+        ]
+      },
+      "facebook": {
+        "ga4_source": "facebook / organic",
+        "views": 90,
+        "sessions": 31,
+        "engaged_sessions": 16,
+        "key_events": 0,
+        "by_property": [
+          {
+            "name": "Lakeside/Lakeview",
+            "views": 18,
+            "sessions": 7,
+            "engaged_sessions": 5,
+            "key_events": 0
+          },
+          {
+            "name": "The Benton",
+            "views": 2,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Lamar Lofts",
+            "views": 22,
+            "sessions": 6,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "The Landings at North Ingleside",
+            "views": 14,
+            "sessions": 5,
+            "engaged_sessions": 3,
+            "key_events": 0
+          },
+          {
+            "name": "The Kenzie",
+            "views": 3,
+            "sessions": 2,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Westminster Club",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 22,
+            "sessions": 6,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Berry Falls",
+            "views": 8,
+            "sessions": 3,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Ingleside Terrace",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Hills at Hoover",
+            "views": 1,
+            "sessions": 1,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Residences at the Overlook",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Santa Fe",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Villa Siena",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Capri Palms",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          }
+        ]
+      },
+      "instagram": {
+        "ga4_source": "instagram / organic",
+        "views": 14,
+        "sessions": 9,
+        "engaged_sessions": 5,
+        "key_events": 2,
+        "by_property": [
+          {
+            "name": "Lakeside/Lakeview",
+            "views": 1,
+            "sessions": 1,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "The Benton",
+            "views": 1,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Lamar Lofts",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "The Landings at North Ingleside",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "The Kenzie",
+            "views": 2,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Westminster Club",
+            "views": 1,
+            "sessions": 1,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Berry Falls",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Ingleside Terrace",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Hills at Hoover",
+            "views": 8,
+            "sessions": 4,
+            "engaged_sessions": 3,
+            "key_events": 2
+          },
+          {
+            "name": "Residences at the Overlook",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Santa Fe",
+            "views": 1,
+            "sessions": 1,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Villa Siena",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          },
+          {
+            "name": "Capri Palms",
+            "views": 0,
+            "sessions": 0,
+            "engaged_sessions": 0,
+            "key_events": 0
+          }
+        ]
+      }
+    }
   }
 }
