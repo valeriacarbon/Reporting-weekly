@@ -1,7 +1,7 @@
 {
   "week_label": "Nov 26 \u2013 Dec 3, 2026",
   "prev_week_label": "Nov 19 \u2013 26, 2026",
-  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-04 (window Nov 27 - Dec 3, 2026). Followers/Posts/Engagement/Views are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields. Westminster Club had zero real posts published in this window (all its scheduled posts for the week fell on Nov 26 or earlier, outside this run's own window) -- confirmed by checking its full getScheduledPosts list, not a data gap.\n\nGBP WINDOW ADVANCED SAME-DAY (2026-12-04): Val reported the GBP sync had been manually refreshed up through Nov 26 ('tienes todo hasta el 26 de noviembre'). Per standing policy this was re-verified live before acting, not trusted on her word alone -- individual GMEV18 pulls across all 13 GBP-connected properties confirmed 7/7 complete daily rows for Nov 20-26, 2026 (pulled twice, independently, both times complete). GBP_CURRENT advances to Nov 20-26, 2026; GBP_PRIOR becomes Nov 13-19, 2026 (reusing that window's already-verified totals as-is). All GBP-derived figures were recomputed: google_business, gbp_by_property (13 properties), the Google Business component of views_channels/views_by_channel/kpis.views for every GBP property, and the GBP clicks component of engagement_by_channel/kpis.engagement. Non-GBP channel data (Facebook/Instagram/TikTok) for this week's report is untouched by this correction. Per-property views deltas are recomputed against the prior published weekly file (week-2026-11-26.json), not against this same-week file's own prior reading.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading (which itself covered Nov 18-27), deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file.",
+  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-04 (window Nov 27 - Dec 3, 2026). Followers/Posts/Engagement/Views are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields. Westminster Club had zero real posts published in this window (all its scheduled posts for the week fell on Nov 26 or earlier, outside this run's own window) -- confirmed by checking its full getScheduledPosts list, not a data gap.\n\nGBP WINDOW ADVANCED SAME-DAY (2026-12-04): Val reported the GBP sync had been manually refreshed up through Nov 26 ('tienes todo hasta el 26 de noviembre'). Per standing policy this was re-verified live before acting, not trusted on her word alone -- individual GMEV18 pulls across all 13 GBP-connected properties confirmed 7/7 complete daily rows for Nov 20-26, 2026 (pulled twice, independently, both times complete). GBP_CURRENT advances to Nov 20-26, 2026; GBP_PRIOR becomes Nov 13-19, 2026 (reusing that window's already-verified totals as-is). All GBP-derived figures were recomputed: google_business, gbp_by_property (13 properties), the Google Business component of views_channels/views_by_channel/kpis.views for every GBP property, and the GBP clicks component of engagement_by_channel/kpis.engagement. Non-GBP channel data (Facebook/Instagram/TikTok) for this week's report is untouched by this correction. Per-property views deltas are recomputed against the prior published weekly file (week-2026-11-26.json), not against this same-week file's own prior reading.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading (which itself covered Nov 18-27), deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file.\n\nCORRECTION (2026-12-04, same day): Val flagged that GBP posts_published must also count posts published directly to Google Business Profile, bypassing Metricool's scheduler/planner entirely -- these don't appear in getScheduledPosts at all (a known structural blind spot, see AUTOMATION.md), but Metricool's individual-posts analytics connector (GMPO01) does capture them. Re-checked GMPO01 for all 13 GBP properties over Nov 19-27 (buffer both sides of the Nov 20-26 window), correcting for GMPO01's confirmed -1 day mislabeling (real date = GMPO01 date + 1 day), and cross-referencing against the getScheduledPosts-sourced count already in this file. Found 3 posts published direct-to-Google that getScheduledPosts missed: Lakeside/Lakeview +1 (real Nov 25, 2026) and Claxton Pointe & Pecan Ridge +2 (real Nov 23 and Nov 25, 2026) -- confirmed stable on an identical repeat pull. GBP posts_published for Nov 20-26, 2026 corrected from 7 to 10; gbp_by_property updated for both properties. Reach/clicks totals were already correct (those come from the evolution connector, which counts all activity regardless of posting origin) -- only the post *count* was undercounted.",
   "kpis": {
     "followers": {
       "current": 2748,
@@ -114,8 +114,8 @@
   },
   "google_business": {
     "posts_published": {
-      "current": 7,
-      "delta": -1
+      "current": 10,
+      "delta": 2
     },
     "post_views": {
       "current": 0,
@@ -145,7 +145,7 @@
   "gbp_by_property": [
     {
       "name": "Lakeside/Lakeview",
-      "posts_published": 1,
+      "posts_published": 2,
       "post_views": 0,
       "reach_search": 676,
       "reach_maps": 66,
@@ -205,7 +205,7 @@
     },
     {
       "name": "Claxton Pointe & Pecan Ridge",
-      "posts_published": 1,
+      "posts_published": 3,
       "post_views": 0,
       "reach_search": 401,
       "reach_maps": 54,
