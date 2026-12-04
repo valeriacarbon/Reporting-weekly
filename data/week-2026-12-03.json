@@ -1374,5 +1374,22 @@
         ]
       }
     }
-  }
+  },
+  "next_steps": [
+    {
+      "channel": "FB Groups",
+      "title": "Continue consistent FB Groups posting",
+      "detail": "Rotate groups, days and posting times to avoid spam flagging. The new FB Groups copy worked — keep working around that same angle."
+    },
+    {
+      "channel": "Google Business",
+      "title": "Refresh the GMB post tone",
+      "detail": "Make it sound warmer without sacrificing intent and hard data."
+    },
+    {
+      "channel": "FB Groups",
+      "title": "FB Groups surfing for Claxton Pecan and Berry Falls",
+      "detail": "Comment under people's posts in the groups."
+    }
+  ]
 }
