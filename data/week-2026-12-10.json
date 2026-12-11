@@ -1,7 +1,7 @@
 {
   "week_label": "Dec 3 \u2013 10, 2026",
   "prev_week_label": "Nov 26 \u2013 Dec 3, 2026",
-  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-11 (window Dec 4-10, 2026). Followers/Views/Engagement are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields.\n\nDATA GAP (Hills at Hoover, Instagram): the IG evolution connector returned a degenerate single all-zero row for this entire week, despite a real Instagram post (Dec 7, confirmed PUBLISHED via getScheduledPosts, live permalink) actually going out. Retried once, identical result -- this is a broken connection on Metricool's analytics side for this one account this week, not a true zero (getBrandSettings also no longer lists an instagramData key for this brandId, even though the account is still posting). Rather than report a false zero: Hills at Hoover's total followers (81) and Instagram views (1,195) are carried forward unchanged from last week, and this week's Instagram engagement for this property is left at 0 as genuinely unmeasured (not a measured zero). Portfolio-level Instagram followers/views totals include this carried-forward figure so property sums still reconcile to the KPI totals. Worth checking whether Hills at Hoover's Instagram needs reconnecting in Metricool.\n\nMETHODOLOGY NOTE flagged by Val this week (2026-12-04, see Claxton Pointe & Pecan Ridge ad-hoc analysis): getScheduledPosts -- the source for posts_channels -- misses Instagram/Facebook Stories posted natively (not through Metricool's planner) and Google Business posts published directly on Google. Confirmed for Claxton: ~18-19 real native stories/week on IG and FB that getScheduledPosts never saw. This week's posts_channels figures below still use the existing getScheduledPosts-only methodology (feed posts/reels, no stories; GBP posts also getScheduledPosts-only, not cross-checked against GMPO01 for direct-to-Google posts this run) for consistency with every prior weekly file -- this is a known, now-confirmed undercount, not a new one introduced this run. Folding stories (available via IGST01/FBST01) and GBP direct-posts (GMPO01) into the standing methodology is a deliberate scope decision for a dedicated follow-up, not something to silently change inside an unattended run -- flagging to Val for a decision on whether to adopt it going forward.\n\nGBP WINDOW: still stuck at Nov 20-26, 2026 (GBP_CURRENT) / Nov 13-19, 2026 (GBP_PRIOR) -- the daily auto-advance check has found the Nov 27-Dec 3 candidate window incomplete every day this week (5 of 7 days synced, Dec 2-3 consistently missing, confirmed with same-day retries each time). All GBP-derived figures (google_business, gbp_by_property, the Google Business component of views_channels/views_by_channel/kpis.views, and the GBP clicks component of engagement_by_channel/kpis.engagement) are carried forward unchanged from last week's file.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading, deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file.",
+  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-11 (window Dec 4-10, 2026). Followers/Views/Engagement are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields.\n\nHills at Hoover: Meta connection issues blocked Instagram access this week, so followers/views for that channel are carried forward unchanged from last week rather than reported as a false zero (also flagged on the property card).\n\nGBP WINDOW: still stuck at Nov 20-26, 2026 (GBP_CURRENT) / Nov 13-19, 2026 (GBP_PRIOR) -- the daily auto-advance check has found the Nov 27-Dec 3 candidate window incomplete every day this week (5 of 7 days synced, Dec 2-3 consistently missing, confirmed with same-day retries each time). All GBP-derived figures (google_business, gbp_by_property, the Google Business component of views_channels/views_by_channel/kpis.views, and the GBP clicks component of engagement_by_channel/kpis.engagement) are carried forward unchanged from last week's file.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading, deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file.\n\nGBP WINDOW ADVANCED SAME-DAY (2026-12-11): Val reported the GBP sync had been manually refreshed through Dec 3 ('ahora refresque MANUALMENTE las metricas de gmb hasta el 3 de dic'). Per standing policy this was re-verified live before acting -- individual GMEV18 pulls across all 13 GBP-connected properties confirmed 7/7 complete daily rows for Nov 27-Dec 3, 2026. GBP_CURRENT advances to Nov 27-Dec 3, 2026; GBP_PRIOR becomes Nov 20-26, 2026 (reusing that window's already-verified totals as-is). Also re-checked GMPO01 (individual posts, outside the planner) for all 13 properties this window and found 3 direct-to-Google posts the planner missed: Claxton Pointe & Pecan Ridge +2 (Nov 27 and Dec 2) and Residences at the Overlook +1 (Dec 2) -- confirmed stable on an identical repeat pull. GBP posts_published for Nov 27-Dec 3 is 11 (8 from the planner + 3 direct-to-Google). All GBP-derived figures recomputed: google_business, gbp_by_property (13 properties), the Google Business component of views_channels/views_by_channel/kpis.views for every GBP property, and the GBP clicks component of engagement_by_channel/kpis.engagement. Non-GBP channel data (Facebook/Instagram/TikTok) for this week's report is untouched by this correction.",
   "kpis": {
     "followers": {
       "current": 2746,
@@ -12,12 +12,12 @@
       "delta": 1
     },
     "engagement": {
-      "current": 1365,
-      "delta": -196
+      "current": 1364,
+      "delta": -197
     },
     "views": {
-      "current": 12724,
-      "delta": -3425
+      "current": 13733,
+      "delta": -2416
     }
   },
   "followers_by_channel": [
@@ -52,7 +52,7 @@
     },
     {
       "channel": "Google Business",
-      "current": 1269
+      "current": 1268
     }
   ],
   "posts_by_channel": [
@@ -88,7 +88,7 @@
     },
     {
       "channel": "Google Business",
-      "current": 5598
+      "current": 6607
     }
   ],
   "facebook_groups": {
@@ -114,164 +114,164 @@
   },
   "google_business": {
     "posts_published": {
-      "current": 10,
-      "delta": 2
+      "current": 11,
+      "delta": 1
     },
     "post_views": {
       "current": 0,
       "delta": 0
     },
     "reach_search": {
-      "current": 4506,
-      "delta": -697
+      "current": 5437,
+      "delta": 931
     },
     "reach_maps": {
-      "current": 1092,
-      "delta": -92
+      "current": 1170,
+      "delta": 78
     },
     "website_clicks": {
-      "current": 437,
-      "delta": -101
+      "current": 485,
+      "delta": 48
     },
     "phone_clicks": {
-      "current": 167,
-      "delta": -5
+      "current": 196,
+      "delta": 29
     },
     "directions_clicks": {
-      "current": 665,
-      "delta": 21
+      "current": 587,
+      "delta": -78
     }
   },
   "gbp_by_property": [
     {
       "name": "Lakeside/Lakeview",
-      "posts_published": 2,
+      "posts_published": 0,
       "post_views": 0,
-      "reach_search": 676,
-      "reach_maps": 66,
-      "website_clicks": 26,
-      "phone_clicks": 1,
-      "directions_clicks": 32
+      "reach_search": 825,
+      "reach_maps": 63,
+      "website_clicks": 29,
+      "phone_clicks": 17,
+      "directions_clicks": 22
     },
     {
       "name": "The Benton",
-      "posts_published": 0,
-      "post_views": 0,
-      "reach_search": 58,
-      "reach_maps": 23,
-      "website_clicks": 14,
-      "phone_clicks": 8,
-      "directions_clicks": 38
-    },
-    {
-      "name": "The Lamar Lofts",
       "posts_published": 1,
       "post_views": 0,
-      "reach_search": 392,
-      "reach_maps": 56,
-      "website_clicks": 26,
-      "phone_clicks": 0,
-      "directions_clicks": 14
-    },
-    {
-      "name": "The Landings at North Ingleside",
-      "posts_published": 1,
-      "post_views": 0,
-      "reach_search": 496,
-      "reach_maps": 57,
-      "website_clicks": 32,
-      "phone_clicks": 10,
-      "directions_clicks": 25
-    },
-    {
-      "name": "The Kenzie",
-      "posts_published": 0,
-      "post_views": 0,
-      "reach_search": 279,
-      "reach_maps": 79,
-      "website_clicks": 29,
-      "phone_clicks": 3,
-      "directions_clicks": 30
-    },
-    {
-      "name": "Westminster Club",
-      "posts_published": 1,
-      "post_views": 0,
-      "reach_search": 209,
-      "reach_maps": 37,
-      "website_clicks": 24,
-      "phone_clicks": 3,
-      "directions_clicks": 33
-    },
-    {
-      "name": "Claxton Pointe & Pecan Ridge",
-      "posts_published": 3,
-      "post_views": 0,
-      "reach_search": 401,
-      "reach_maps": 54,
-      "website_clicks": 31,
-      "phone_clicks": 27,
-      "directions_clicks": 4
-    },
-    {
-      "name": "Berry Falls",
-      "posts_published": 0,
-      "post_views": 0,
-      "reach_search": 281,
-      "reach_maps": 67,
-      "website_clicks": 42,
-      "phone_clicks": 17,
-      "directions_clicks": 50
-    },
-    {
-      "name": "Ingleside Terrace",
-      "posts_published": 0,
-      "post_views": 0,
-      "reach_search": 180,
-      "reach_maps": 41,
-      "website_clicks": 34,
-      "phone_clicks": 7,
+      "reach_search": 74,
+      "reach_maps": 39,
+      "website_clicks": 37,
+      "phone_clicks": 5,
       "directions_clicks": 19
     },
     {
-      "name": "Hills at Hoover",
+      "name": "The Lamar Lofts",
       "posts_published": 0,
       "post_views": 0,
-      "reach_search": 253,
-      "reach_maps": 92,
+      "reach_search": 492,
+      "reach_maps": 67,
+      "website_clicks": 23,
+      "phone_clicks": 2,
+      "directions_clicks": 25
+    },
+    {
+      "name": "The Landings at North Ingleside",
+      "posts_published": 0,
+      "post_views": 0,
+      "reach_search": 545,
+      "reach_maps": 53,
+      "website_clicks": 51,
+      "phone_clicks": 7,
+      "directions_clicks": 26
+    },
+    {
+      "name": "The Kenzie",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 382,
+      "reach_maps": 70,
+      "website_clicks": 40,
+      "phone_clicks": 7,
+      "directions_clicks": 14
+    },
+    {
+      "name": "Westminster Club",
+      "posts_published": 0,
+      "post_views": 0,
+      "reach_search": 263,
+      "reach_maps": 41,
+      "website_clicks": 20,
+      "phone_clicks": 10,
+      "directions_clicks": 23
+    },
+    {
+      "name": "Claxton Pointe & Pecan Ridge",
+      "posts_published": 2,
+      "post_views": 0,
+      "reach_search": 477,
+      "reach_maps": 52,
+      "website_clicks": 45,
+      "phone_clicks": 21,
+      "directions_clicks": 18
+    },
+    {
+      "name": "Berry Falls",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 416,
+      "reach_maps": 119,
+      "website_clicks": 32,
+      "phone_clicks": 12,
+      "directions_clicks": 65
+    },
+    {
+      "name": "Ingleside Terrace",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 251,
+      "reach_maps": 40,
+      "website_clicks": 26,
+      "phone_clicks": 8,
+      "directions_clicks": 14
+    },
+    {
+      "name": "Hills at Hoover",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 289,
+      "reach_maps": 76,
       "website_clicks": 43,
-      "phone_clicks": 33,
-      "directions_clicks": 55
+      "phone_clicks": 29,
+      "directions_clicks": 51
     },
     {
       "name": "Residences at the Overlook",
-      "posts_published": 1,
+      "posts_published": 2,
       "post_views": 0,
-      "reach_search": 259,
-      "reach_maps": 38,
-      "website_clicks": 36,
-      "phone_clicks": 19,
-      "directions_clicks": 30
+      "reach_search": 318,
+      "reach_maps": 29,
+      "website_clicks": 37,
+      "phone_clicks": 21,
+      "directions_clicks": 13
     },
     {
       "name": "Santa Fe",
-      "posts_published": 0,
+      "posts_published": 1,
       "post_views": 0,
-      "reach_search": 631,
-      "reach_maps": 213,
-      "website_clicks": 42,
-      "phone_clicks": 14,
-      "directions_clicks": 139
+      "reach_search": 618,
+      "reach_maps": 254,
+      "website_clicks": 28,
+      "phone_clicks": 20,
+      "directions_clicks": 122
     },
     {
       "name": "Villa Siena",
       "posts_published": 1,
       "post_views": 0,
-      "reach_search": 391,
-      "reach_maps": 269,
-      "website_clicks": 58,
-      "phone_clicks": 25,
-      "directions_clicks": 196
+      "reach_search": 487,
+      "reach_maps": 267,
+      "website_clicks": 74,
+      "phone_clicks": 37,
+      "directions_clicks": 175
     }
   ],
   "properties": [
@@ -295,13 +295,13 @@
         "delta": -14
       },
       "views": {
-        "current": 871,
-        "delta": -617
+        "current": 1017,
+        "delta": -471
       },
       "views_channels": {
         "Facebook": 33,
         "Instagram": 96,
-        "Google Business": 742
+        "Google Business": 888
       },
       "top_channel": "Google Business"
     },
@@ -324,14 +324,14 @@
         "delta": -16
       },
       "views": {
-        "current": 832,
-        "delta": -567
+        "current": 864,
+        "delta": -535
       },
       "views_channels": {
         "Facebook": 177,
         "Instagram": 484,
         "TikTok": 90,
-        "Google Business": 81
+        "Google Business": 113
       },
       "top_channel": "Instagram"
     },
@@ -355,14 +355,14 @@
         "delta": 29
       },
       "views": {
-        "current": 1589,
-        "delta": 183
+        "current": 1700,
+        "delta": 294
       },
       "views_channels": {
         "Facebook": 28,
         "Instagram": 525,
         "TikTok": 588,
-        "Google Business": 448
+        "Google Business": 559
       },
       "top_channel": "TikTok"
     },
@@ -385,14 +385,14 @@
         "delta": 4
       },
       "views": {
-        "current": 913,
-        "delta": 325
+        "current": 958,
+        "delta": 370
       },
       "views_channels": {
         "Facebook": 45,
         "Instagram": 58,
         "TikTok": 257,
-        "Google Business": 553
+        "Google Business": 598
       },
       "top_channel": "Google Business"
     },
@@ -415,14 +415,14 @@
         "delta": -22
       },
       "views": {
-        "current": 718,
-        "delta": -1615
+        "current": 812,
+        "delta": -1521
       },
       "views_channels": {
         "Facebook": 27,
         "Instagram": 185,
         "TikTok": 148,
-        "Google Business": 358
+        "Google Business": 452
       },
       "top_channel": "Google Business"
     },
@@ -446,14 +446,14 @@
         "delta": -113
       },
       "views": {
-        "current": 398,
-        "delta": -977
+        "current": 456,
+        "delta": -919
       },
       "views_channels": {
         "Facebook": 45,
         "Instagram": 8,
         "TikTok": 99,
-        "Google Business": 246
+        "Google Business": 304
       },
       "top_channel": "Google Business"
     },
@@ -477,16 +477,16 @@
         "delta": 21
       },
       "views": {
-        "current": 1272,
-        "delta": 344
+        "current": 1346,
+        "delta": 418
       },
       "views_channels": {
         "Facebook": 24,
         "Instagram": 299,
         "TikTok": 494,
-        "Google Business": 455
+        "Google Business": 529
       },
-      "top_channel": "TikTok"
+      "top_channel": "Google Business"
     },
     {
       "name": "Berry Falls",
@@ -508,14 +508,14 @@
         "delta": 1
       },
       "views": {
-        "current": 799,
-        "delta": 238
+        "current": 986,
+        "delta": 425
       },
       "views_channels": {
         "Facebook": 10,
         "Instagram": 284,
         "TikTok": 157,
-        "Google Business": 348
+        "Google Business": 535
       },
       "top_channel": "Google Business"
     },
@@ -538,16 +538,16 @@
         "delta": 1
       },
       "views": {
-        "current": 564,
-        "delta": -220
+        "current": 634,
+        "delta": -150
       },
       "views_channels": {
         "Facebook": 38,
         "Instagram": 269,
         "TikTok": 36,
-        "Google Business": 221
+        "Google Business": 291
       },
-      "top_channel": "Instagram"
+      "top_channel": "Google Business"
     },
     {
       "name": "Hills at Hoover",
@@ -569,16 +569,17 @@
         "delta": 1
       },
       "views": {
-        "current": 1729,
-        "delta": 69
+        "current": 1749,
+        "delta": 89
       },
       "views_channels": {
         "Facebook": 36,
         "Instagram": 1195,
         "TikTok": 153,
-        "Google Business": 345
+        "Google Business": 365
       },
-      "top_channel": "Instagram"
+      "top_channel": "Instagram",
+      "note": "Meta connection issues blocked Instagram access this week"
     },
     {
       "name": "Residences at the Overlook",
@@ -599,14 +600,14 @@
         "delta": -2
       },
       "views": {
-        "current": 878,
-        "delta": 258
+        "current": 928,
+        "delta": 308
       },
       "views_channels": {
         "Facebook": 16,
         "Instagram": 452,
         "TikTok": 113,
-        "Google Business": 297
+        "Google Business": 347
       },
       "top_channel": "Instagram"
     },
@@ -629,14 +630,14 @@
         "delta": 1
       },
       "views": {
-        "current": 1028,
-        "delta": 42
+        "current": 1056,
+        "delta": 70
       },
       "views_channels": {
         "Facebook": 113,
         "Instagram": 6,
         "TikTok": 65,
-        "Google Business": 844
+        "Google Business": 872
       },
       "top_channel": "Google Business"
     },
@@ -659,13 +660,13 @@
         "delta": 1
       },
       "views": {
-        "current": 861,
-        "delta": -35
+        "current": 955,
+        "delta": 59
       },
       "views_channels": {
         "Facebook": 119,
         "Instagram": 82,
-        "Google Business": 660
+        "Google Business": 754
       },
       "top_channel": "Google Business"
     },
@@ -917,16 +918,16 @@
     ],
     "note": "No new GA4 export received this week for Google Business URL Tracking -- numbers carried forward unchanged from last week's reading."
   },
-  "gbp_window_label": "Nov 19 \u2013 26, 2026",
-  "gbp_prev_window_label": "Nov 12 \u2013 19, 2026",
+  "gbp_window_label": "Nov 26 \u2013 Dec 3, 2026",
+  "gbp_prev_window_label": "Nov 19 \u2013 26, 2026",
   "gbp_window": {
     "current": {
-      "start": "2026-11-20",
-      "end": "2026-11-26"
+      "start": "2026-11-27",
+      "end": "2026-12-03"
     },
     "prior": {
-      "start": "2026-11-13",
-      "end": "2026-11-19"
+      "start": "2026-11-20",
+      "end": "2026-11-26"
     }
   }
 }

@@ -480,12 +480,14 @@ def property_card(p, maxes):
           <div class="metric-value posts-total">{fmt(p["posts"]["current"])}</div>
           <div class="channel-chips">{post_channel_chips(p["posts_channels"])}</div>
         </div>'''
+    note_html = f'<div class="property-card-note">{esc(p["note"])}</div>' if p.get("note") else ""
     return f'''
     <div class="property-card">
       <div class="property-card-head">
         <h3>{esc(p["name"])}</h3>
         <span class="top-channel-badge" style="border-color:var(--{color_key}); color:var(--{color_key})">{esc(p["top_channel"])}</span>
       </div>
+      {note_html}
       {posts_row}
       {"".join(rows)}
     </div>'''
