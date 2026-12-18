@@ -387,3 +387,24 @@
 2026-12-16T15:11:06Z   [brief] slide 7 (Next steps): ok (1 'N/A' cell(s))
 2026-12-16T15:11:06Z   [brief] wrote organic-brief_2026-12-10.html
 2026-12-16T15:11:20Z   [brief] wrote organic-brief_2026-12-10.pdf
+2026-12-18T13:10:47Z === weekly build start: data/week-2026-12-17.json ===
+2026-12-18T13:10:47Z [detail-pack] OK
+2026-12-18T13:10:47Z   [GBP_CURRENT] posts window:   2026-12-04 .. 2026-12-10
+2026-12-18T13:10:47Z   [GBP_CURRENT] metrics window: 2026-12-04 .. 2026-12-10
+2026-12-18T13:10:47Z   [GBP_PRIOR] posts window:   2026-11-27 .. 2026-12-03
+2026-12-18T13:10:47Z   [GBP_PRIOR] metrics window: 2026-11-27 .. 2026-12-03
+2026-12-18T13:10:47Z   wrote /home/user/Reporting-weekly/index.html
+2026-12-18T13:10:47Z [organic-brief] OK
+2026-12-18T13:10:47Z   [brief] this week: week-2026-12-17.json (Dec 10 – 17, 2026)
+2026-12-18T13:10:47Z   [brief] last week: week-2026-12-10.json
+2026-12-18T13:10:47Z   [brief] GBP property comparison file: NONE (property WoW shows no prior wk)
+2026-12-18T13:10:47Z   [brief] organic_links: none this week, carried forward from week-2026-11-26.json (Nov 18 – 27, 2026)
+2026-12-18T13:10:47Z   [brief] slide 1 (Top channels): ok
+2026-12-18T13:10:47Z   [brief] slide 2 (Social Scoreboard): ok
+2026-12-18T13:10:47Z   [brief] slide 3 (Social Scoreboard — views): ok
+2026-12-18T13:10:47Z   [brief] slide 4 (Google My Business): ok
+2026-12-18T13:10:47Z   [brief] slide 5 (Organic URL Tracking): ok
+2026-12-18T13:10:47Z   [brief] slide 6 (Organic URL Tracking — by property): ok
+2026-12-18T13:10:47Z   [brief] slide 7 (Next steps): ok (1 'N/A' cell(s))
+2026-12-18T13:10:47Z   [brief] wrote organic-brief_2026-12-17.html
+2026-12-18T13:10:47Z === weekly build end: Detail Pack OK, Organic Brief OK ===
