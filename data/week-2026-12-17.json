@@ -1189,5 +1189,17 @@
         ]
       }
     }
-  }
+  },
+  "next_steps": [
+    {
+      "channel": "Google Business",
+      "title": "Finetune GMB copywriting with findings and best performing practices",
+      "detail": "Push specials for each property."
+    },
+    {
+      "channel": "FB Groups",
+      "title": "Push FBGP content",
+      "detail": "Finetune with findings and test different formats."
+    }
+  ]
 }
