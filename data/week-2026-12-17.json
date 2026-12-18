@@ -1,7 +1,7 @@
 {
   "week_label": "Dec 10 – 17, 2026",
   "prev_week_label": "Dec 3 – 10, 2026",
-  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-18 (window Dec 11-17, 2026). Followers/Views/Engagement are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields (several properties' evolution fields again showed the known phantom-post overcount this week, e.g. Claxton Pointe & Pecan Ridge and Ingleside Terrace showing IGEV37=1-2 almost every day when getScheduledPosts confirms only 1 real Instagram post each -- getScheduledPosts was trusted as always).\n\nHills at Hoover: Instagram is still blocked by the same Meta connection issue flagged in prior weeks -- this week's getBrandSettings pull no longer lists an instagramData connection for this brand at all, and the one IG post Metricool attempted to publish for Hills this week (Dec 14) came back with provider status ERROR, \"Instagram was disconnected\". Followers/views for that channel are carried forward unchanged from last week rather than reported as a false zero (also flagged on the property card); Facebook and TikTok for Hills are live, real data this week.\n\nGBP WINDOW: still stuck at Dec 4-10, 2026 (GBP_CURRENT) / Nov 27-Dec 3, 2026 (GBP_PRIOR) -- this morning's daily auto-advance check tested the Dec 11-17 candidate window and found it only 3 of 7 days synced (Dec 14-17 missing), so it correctly stayed quiet and GBP was carried forward unchanged into this file. All GBP-derived figures (google_business, gbp_by_property, the Google Business component of views_channels/views_by_channel/kpis.views, and the GBP clicks component of engagement_by_channel/kpis.engagement) are carried forward unchanged from last week's file. The daily auto-advance check continues to run and will publish a same-day correction here once Dec 11-17 passes its completeness test.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading, deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file. 'social_posts' (feeds the Organic Brief's Social Wins slide) was likewise not pulled this run -- that slide will show \"No data\" until a future run adds it.",
+  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-18 (window Dec 11-17, 2026). Followers/Views/Engagement are from the Metricool evolution connector for this exact week; posts_channels for EVERY network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields (several properties' evolution fields again showed the known phantom-post overcount this week, e.g. Claxton Pointe & Pecan Ridge and Ingleside Terrace showing IGEV37=1-2 almost every day when getScheduledPosts confirms only 1 real Instagram post each -- getScheduledPosts was trusted as always).\n\nHills at Hoover: Instagram is still blocked by the same Meta connection issue flagged in prior weeks -- this week's getBrandSettings pull no longer lists an instagramData connection for this brand at all, and the one IG post Metricool attempted to publish for Hills this week (Dec 14) came back with provider status ERROR, \"Instagram was disconnected\". Followers/views for that channel are carried forward unchanged from last week rather than reported as a false zero (also flagged on the property card); Facebook and TikTok for Hills are live, real data this week.\n\nGBP WINDOW: still stuck at Dec 4-10, 2026 (GBP_CURRENT) / Nov 27-Dec 3, 2026 (GBP_PRIOR) -- this morning's daily auto-advance check tested the Dec 11-17 candidate window and found it only 3 of 7 days synced (Dec 14-17 missing), so it correctly stayed quiet and GBP was carried forward unchanged into this file. All GBP-derived figures (google_business, gbp_by_property, the Google Business component of views_channels/views_by_channel/kpis.views, and the GBP clicks component of engagement_by_channel/kpis.engagement) are carried forward unchanged from last week's file. The daily auto-advance check continues to run and will publish a same-day correction here once Dec 11-17 passes its completeness test.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading, deltas zeroed. No new 'top_content', 'next_steps', or 'organic_links' input from Val this week either -- per the file's own rule, these are per-week inputs from Val and are never copied forward automatically, so they're simply left out of this file. 'social_posts' (feeds the Organic Brief's Social Wins slide) was likewise not pulled this run -- that slide will show \"No data\" until a future run adds it.\n\nSAME-DAY UPDATE (2026-12-18, later): Val sent a new GA4 'Organic Links Performance' export (FB Groups, GMB, Facebook, Instagram sections; window Dec 10-18, 2026) and said GMB has been refreshed through Dec 10. Re-verified live rather than trusting that claim: individual GMEV18 pulls for all 13 GBP-connected properties for the Dec 11-17 candidate window still show only 5/7 days synced (Dec 16-17 missing) -- GBP_CURRENT stays at Dec 4-10, 2026 / Nov 27-Dec 3, 2026, unchanged; her message matches that GBP_CURRENT end date (Dec 10), not a signal to advance further. url_tracking (FB Groups) and gmb_url_tracking (GMB) were updated from the new export -- gmb_url_tracking's window (Dec 10-18) does not exactly match GBP_CURRENT (Dec 4-10) but was applied anyway as the freshest reading available, flagged in that section's own note. organic_links (Brief-only) was also written with all four GA4 sources from this export. 'Aztec Villa' rows in the GMB and Instagram sections were left out (stray/legacy -- Capri Palms has no GBP or Instagram connection).",
   "kpis": {
     "followers": {
       "current": 2766,
@@ -687,16 +687,16 @@
   ],
   "url_tracking": {
     "views": {
-      "current": 65,
-      "delta": 0
+      "current": 71,
+      "delta": 6
     },
     "sessions": {
-      "current": 42,
-      "delta": 0
+      "current": 35,
+      "delta": -7
     },
     "engaged_sessions": {
-      "current": 27,
-      "delta": 0
+      "current": 24,
+      "delta": -3
     },
     "tours": {
       "current": 0,
@@ -705,9 +705,9 @@
     "by_property": [
       {
         "name": "Lakeside/Lakeview",
-        "views": 0,
-        "sessions": 0,
-        "engaged_sessions": 0,
+        "views": 12,
+        "sessions": 5,
+        "engaged_sessions": 4,
         "tours": 0
       },
       {
@@ -719,75 +719,75 @@
       },
       {
         "name": "The Lamar Lofts",
-        "views": 3,
-        "sessions": 2,
-        "engaged_sessions": 1,
+        "views": 8,
+        "sessions": 5,
+        "engaged_sessions": 3,
         "tours": 0
       },
       {
         "name": "The Landings at North Ingleside",
-        "views": 8,
-        "sessions": 7,
+        "views": 10,
+        "sessions": 5,
         "engaged_sessions": 3,
         "tours": 0
       },
       {
         "name": "The Kenzie",
-        "views": 4,
-        "sessions": 2,
-        "engaged_sessions": 2,
-        "tours": 0
-      },
-      {
-        "name": "Westminster Club",
-        "views": 11,
-        "sessions": 4,
-        "engaged_sessions": 3,
-        "tours": 0
-      },
-      {
-        "name": "Claxton Pointe & Pecan Ridge",
-        "views": 3,
-        "sessions": 2,
-        "engaged_sessions": 1,
-        "tours": 0
-      },
-      {
-        "name": "Berry Falls",
-        "views": 4,
-        "sessions": 5,
-        "engaged_sessions": 2,
-        "tours": 0
-      },
-      {
-        "name": "Ingleside Terrace",
-        "views": 6,
-        "sessions": 5,
-        "engaged_sessions": 4,
-        "tours": 0
-      },
-      {
-        "name": "Hills at Hoover",
-        "views": 16,
-        "sessions": 9,
-        "engaged_sessions": 6,
-        "tours": 0
-      },
-      {
-        "name": "Residences at the Overlook",
-        "views": 8,
-        "sessions": 5,
-        "engaged_sessions": 4,
-        "tours": 0
-      },
-      {
-        "name": "Santa Fe",
-        "views": 2,
+        "views": 5,
         "sessions": 1,
         "engaged_sessions": 1,
         "tours": 0
       },
       {
+        "name": "Westminster Club",
+        "views": 6,
+        "sessions": 3,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "Claxton Pointe & Pecan Ridge",
+        "views": 8,
+        "sessions": 5,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "Berry Falls",
+        "views": 6,
+        "sessions": 5,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "Ingleside Terrace",
+        "views": 0,
+        "sessions": 0,
+        "engaged_sessions": 0,
+        "tours": 0
+      },
+      {
+        "name": "Hills at Hoover",
+        "views": 10,
+        "sessions": 2,
+        "engaged_sessions": 2,
+        "tours": 0
+      },
+      {
+        "name": "Residences at the Overlook",
+        "views": 6,
+        "sessions": 4,
+        "engaged_sessions": 2,
+        "tours": 0
+      },
+      {
+        "name": "Santa Fe",
+        "views": 0,
+        "sessions": 0,
+        "engaged_sessions": 0,
+        "tours": 0
+      },
+      {
         "name": "Villa Siena",
         "views": 0,
         "sessions": 0,
@@ -795,119 +795,119 @@
         "tours": 0
       }
     ],
-    "note": "No new GA4 export received this week for Facebook Groups URL Tracking -- numbers carried forward unchanged from last week's reading."
+    "note": "New GA4 export received from Val (window Dec 10 – 18, 2026, her own Looker Studio date range)."
   },
   "gmb_url_tracking": {
     "views": {
-      "current": 1820,
-      "delta": 0
+      "current": 1734,
+      "delta": -86
     },
     "sessions": {
-      "current": 702,
-      "delta": 0
+      "current": 648,
+      "delta": -54
     },
     "engaged_sessions": {
-      "current": 504,
-      "delta": 0
+      "current": 456,
+      "delta": -48
     },
     "key_events": {
-      "current": 12,
-      "delta": 0
+      "current": 28,
+      "delta": 16
     },
     "by_property": [
       {
         "name": "Lakeside/Lakeview",
-        "views": 9,
-        "sessions": 9,
-        "engaged_sessions": 0,
+        "views": 20,
+        "sessions": 12,
+        "engaged_sessions": 4,
         "key_events": 0
       },
       {
         "name": "The Benton",
-        "views": 62,
-        "sessions": 24,
-        "engaged_sessions": 20,
+        "views": 68,
+        "sessions": 28,
+        "engaged_sessions": 18,
         "key_events": 0
       },
       {
         "name": "The Lamar Lofts",
-        "views": 105,
-        "sessions": 32,
-        "engaged_sessions": 25,
+        "views": 75,
+        "sessions": 26,
+        "engaged_sessions": 19,
         "key_events": 2
       },
       {
         "name": "The Landings at North Ingleside",
-        "views": 10,
-        "sessions": 10,
-        "engaged_sessions": 0,
+        "views": 13,
+        "sessions": 11,
+        "engaged_sessions": 1,
         "key_events": 0
       },
       {
         "name": "The Kenzie",
-        "views": 9,
+        "views": 12,
         "sessions": 9,
-        "engaged_sessions": 0,
+        "engaged_sessions": 1,
         "key_events": 0
       },
       {
         "name": "Westminster Club",
-        "views": 91,
-        "sessions": 38,
-        "engaged_sessions": 31,
-        "key_events": 0
+        "views": 60,
+        "sessions": 24,
+        "engaged_sessions": 20,
+        "key_events": 2
       },
       {
         "name": "Claxton Pointe & Pecan Ridge",
-        "views": 105,
-        "sessions": 32,
-        "engaged_sessions": 25,
+        "views": 75,
+        "sessions": 26,
+        "engaged_sessions": 19,
         "key_events": 2
       },
       {
         "name": "Berry Falls",
-        "views": 248,
-        "sessions": 91,
-        "engaged_sessions": 67,
-        "key_events": 0
+        "views": 410,
+        "sessions": 103,
+        "engaged_sessions": 84,
+        "key_events": 8
       },
       {
         "name": "Ingleside Terrace",
-        "views": 253,
-        "sessions": 93,
-        "engaged_sessions": 66,
-        "key_events": 2
+        "views": 211,
+        "sessions": 100,
+        "engaged_sessions": 53,
+        "key_events": 0
       },
       {
         "name": "Hills at Hoover",
-        "views": 204,
-        "sessions": 86,
-        "engaged_sessions": 58,
+        "views": 142,
+        "sessions": 59,
+        "engaged_sessions": 44,
         "key_events": 2
       },
       {
         "name": "Residences at the Overlook",
-        "views": 178,
-        "sessions": 60,
-        "engaged_sessions": 57,
-        "key_events": 0
+        "views": 199,
+        "sessions": 75,
+        "engaged_sessions": 63,
+        "key_events": 6
       },
       {
         "name": "Santa Fe",
-        "views": 222,
-        "sessions": 97,
-        "engaged_sessions": 66,
-        "key_events": 0
+        "views": 130,
+        "sessions": 56,
+        "engaged_sessions": 40,
+        "key_events": 2
       },
       {
         "name": "Villa Siena",
-        "views": 324,
-        "sessions": 121,
-        "engaged_sessions": 89,
+        "views": 319,
+        "sessions": 119,
+        "engaged_sessions": 90,
         "key_events": 4
       }
     ],
-    "note": "No new GA4 export received this week for Google Business URL Tracking -- numbers carried forward unchanged from last week's reading."
+    "note": "New GA4 export received from Val (window Dec 10 – 18, 2026). This export's own window does not exactly match GBP_CURRENT (Dec 4 – 10, 2026, shown above) -- GBP_CURRENT is still stuck there per this week's completeness checks (Dec 11-17 confirmed only 5/7 synced as of this update). Applied here anyway since it's the freshest export available and its end date (Dec 10) lines up with GBP_CURRENT's own end date; flagging the imperfect window match rather than silently treating it as a clean match."
   },
   "gbp_window_label": "Dec 3 – 10, 2026",
   "gbp_prev_window_label": "Nov 26 – Dec 3, 2026",
@@ -919,6 +919,275 @@
     "prior": {
       "start": "2026-11-27",
       "end": "2026-12-03"
+    }
+  },
+  "organic_links": {
+    "window_label": "Dec 10 – 18, 2026",
+    "note": "GA4 'Organic Links Performance' export from Val, pulled 2026-12-18. 'Aztec Villa' rows (GMB and Instagram sections) are stray/legacy -- Capri Palms (the merged property) has no GBP or Instagram connection, so those rows are left out per the 2026-11-13 Aztec Villa/Capri Palms merge rule.",
+    "sources": {
+      "fbgp": {
+        "views": 71,
+        "sessions": 35,
+        "engaged_sessions": 24,
+        "key_events": 0,
+        "by_property": [
+          {
+            "name": "Lakeside/Lakeview",
+            "views": 12,
+            "sessions": 5,
+            "engaged_sessions": 4,
+            "key_events": 0
+          },
+          {
+            "name": "The Lamar Lofts",
+            "views": 8,
+            "sessions": 5,
+            "engaged_sessions": 3,
+            "key_events": 0
+          },
+          {
+            "name": "The Landings at North Ingleside",
+            "views": 10,
+            "sessions": 5,
+            "engaged_sessions": 3,
+            "key_events": 0
+          },
+          {
+            "name": "The Kenzie",
+            "views": 5,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Westminster Club",
+            "views": 6,
+            "sessions": 3,
+            "engaged_sessions": 3,
+            "key_events": 0
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 8,
+            "sessions": 5,
+            "engaged_sessions": 3,
+            "key_events": 0
+          },
+          {
+            "name": "Berry Falls",
+            "views": 6,
+            "sessions": 5,
+            "engaged_sessions": 3,
+            "key_events": 0
+          },
+          {
+            "name": "Hills at Hoover",
+            "views": 10,
+            "sessions": 2,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Residences at the Overlook",
+            "views": 6,
+            "sessions": 4,
+            "engaged_sessions": 2,
+            "key_events": 0
+          }
+        ]
+      },
+      "gmb": {
+        "views": 1734,
+        "sessions": 648,
+        "engaged_sessions": 456,
+        "key_events": 28,
+        "by_property": [
+          {
+            "name": "Lakeside/Lakeview",
+            "views": 20,
+            "sessions": 12,
+            "engaged_sessions": 4,
+            "key_events": 0
+          },
+          {
+            "name": "The Benton",
+            "views": 68,
+            "sessions": 28,
+            "engaged_sessions": 18,
+            "key_events": 0
+          },
+          {
+            "name": "The Lamar Lofts",
+            "views": 75,
+            "sessions": 26,
+            "engaged_sessions": 19,
+            "key_events": 2
+          },
+          {
+            "name": "The Landings at North Ingleside",
+            "views": 13,
+            "sessions": 11,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Kenzie",
+            "views": 12,
+            "sessions": 9,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Westminster Club",
+            "views": 60,
+            "sessions": 24,
+            "engaged_sessions": 20,
+            "key_events": 2
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 75,
+            "sessions": 26,
+            "engaged_sessions": 19,
+            "key_events": 2
+          },
+          {
+            "name": "Berry Falls",
+            "views": 410,
+            "sessions": 103,
+            "engaged_sessions": 84,
+            "key_events": 8
+          },
+          {
+            "name": "Ingleside Terrace",
+            "views": 211,
+            "sessions": 100,
+            "engaged_sessions": 53,
+            "key_events": 0
+          },
+          {
+            "name": "Hills at Hoover",
+            "views": 142,
+            "sessions": 59,
+            "engaged_sessions": 44,
+            "key_events": 2
+          },
+          {
+            "name": "Residences at the Overlook",
+            "views": 199,
+            "sessions": 75,
+            "engaged_sessions": 63,
+            "key_events": 6
+          },
+          {
+            "name": "Santa Fe",
+            "views": 130,
+            "sessions": 56,
+            "engaged_sessions": 40,
+            "key_events": 2
+          },
+          {
+            "name": "Villa Siena",
+            "views": 319,
+            "sessions": 119,
+            "engaged_sessions": 90,
+            "key_events": 4
+          }
+        ]
+      },
+      "facebook": {
+        "views": 49,
+        "sessions": 25,
+        "engaged_sessions": 15,
+        "key_events": 0,
+        "by_property": [
+          {
+            "name": "Lakeside/Lakeview",
+            "views": 4,
+            "sessions": 4,
+            "engaged_sessions": 3,
+            "key_events": 0
+          },
+          {
+            "name": "The Benton",
+            "views": 16,
+            "sessions": 5,
+            "engaged_sessions": 5,
+            "key_events": 0
+          },
+          {
+            "name": "The Lamar Lofts",
+            "views": 5,
+            "sessions": 3,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Landings at North Ingleside",
+            "views": 6,
+            "sessions": 2,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "The Kenzie",
+            "views": 3,
+            "sessions": 2,
+            "engaged_sessions": 2,
+            "key_events": 0
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 5,
+            "sessions": 3,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Berry Falls",
+            "views": 4,
+            "sessions": 2,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Hills at Hoover",
+            "views": 6,
+            "sessions": 4,
+            "engaged_sessions": 1,
+            "key_events": 0
+          }
+        ]
+      },
+      "instagram": {
+        "views": 5,
+        "sessions": 3,
+        "engaged_sessions": 2,
+        "key_events": 0,
+        "by_property": [
+          {
+            "name": "The Lamar Lofts",
+            "views": 2,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Claxton Pointe & Pecan Ridge",
+            "views": 2,
+            "sessions": 1,
+            "engaged_sessions": 1,
+            "key_events": 0
+          },
+          {
+            "name": "Berry Falls",
+            "views": 1,
+            "sessions": 1,
+            "engaged_sessions": 0,
+            "key_events": 0
+          }
+        ]
+      }
     }
   }
 }
