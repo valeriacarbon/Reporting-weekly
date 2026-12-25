@@ -1,0 +1,937 @@
+{
+  "week_label": "Dec 17 – 24, 2026",
+  "prev_week_label": "Dec 10 – 17, 2026",
+  "generated_note": "Pulled live from Metricool by the Friday weekly automation on 2026-12-25 (window Dec 18-24, 2026). Followers/Views/Engagement are from the Metricool evolution connector for this exact week; posts_channels for every network are sourced from getScheduledPosts ground truth per the 2026-11-13 methodology fix, not the evolution SUM fields.\n\nTHREE SEPARATE METRICOOL ACCOUNT ANOMALIES affected this week's data, each handled with its own carry-forward technique rather than a single blanket freeze:\n\n1) Santa Fe and Villa Siena are completely gone from the Metricool account -- absent from getBrandSettings' brand list, with every analytics and scheduled-posts call for either brand returning 403 Forbidden \"Access denied to blog\". First observed 2026-12-21 and flagged to Val the same day and again on 2026-12-23; reconfirmed still broken with a fresh getBrandSettings pull at the start of this run (2026-12-25) -- five consecutive days now, and this is the first Friday it has affected the main weekly report (not just the daily GBP check). No data could be pulled for either property this week on any channel (Facebook/Instagram/TikTok/GBP); both property entries are carried forward completely unchanged from last week's file, deltas zeroed.\n\n2) Lakeside/Lakeview lost its Instagram connection mid-week -- getBrandSettings no longer lists an instagramData connection, and a Dec 24 post attempt came back with provider status ERROR, \"Instagram was disconnected\". An earlier Instagram post (Dec 21, a reel) published successfully before the disconnect and is counted in posts_channels. Instagram's followers/views/engagement contribution is carried forward unchanged from last week (IG followers backed out by subtraction from last week's known total, since IG evolution history is now unreadable too: 119 total - 46 Facebook - 50 TikTok = 23); Facebook and TikTok are live, real data this week.\n\n3) Capri Palms lost its Facebook connection -- getBrandSettings no longer lists a facebookData connection, contradicting the 2026-10-30 Aztec Villa merge record of it being connected. TikTok, the one remaining connected channel, showed zero real change this week (followers flat at 42, zero posts scheduled, same as last week), so the entire property entry is carried forward unchanged rather than guessing at a Facebook freeze with no real activity to credit either way.\n\nHills at Hoover's Instagram remains blocked by the same ongoing Meta connection issue flagged in prior weeks (no instagramData connection; this week's IG post attempt again errored \"Instagram was disconnected\") -- followers/views for that channel carried forward unchanged as before; Facebook and TikTok for Hills are live, real data this week.\n\nGBP WINDOW: still stuck at Dec 4-10, 2026 (GBP_CURRENT) / Nov 27-Dec 3, 2026 (GBP_PRIOR). The Dec 11-17 candidate window cannot be verified as complete because two of the thirteen GBP-connected properties (Santa Fe, Villa Siena) are entirely inaccessible (anomaly #1 above) -- a candidate week is only advanced once every property's data is confirmed complete, so GBP stays frozen until Metricool access to those two brands is restored. All GBP-derived figures (google_business, gbp_by_property, the Google Business component of views_channels/views_by_channel/kpis.views, and the GBP clicks component of engagement_by_channel/kpis.engagement) are carried forward unchanged from last week's file. The daily auto-advance check continues to run and will publish a same-day correction here once the candidate window passes.\n\nNo new GA4 export arrived this week for either FB Groups or GMB URL Tracking -- both carried forward unchanged from last week's reading, deltas zeroed. No new 'organic_links' input from Val this week either -- per the file's own rule, this is a per-week input from Val and is never copied forward automatically, so it's simply left out of this file.",
+  "kpis": {
+    "followers": {
+      "current": 2785,
+      "delta": 19
+    },
+    "posts": {
+      "current": 61,
+      "delta": 27
+    },
+    "engagement": {
+      "current": 1508,
+      "delta": 120
+    },
+    "views": {
+      "current": 18311,
+      "delta": 5503
+    }
+  },
+  "followers_by_channel": [
+    {
+      "channel": "Facebook",
+      "current": 1858,
+      "delta": 10
+    },
+    {
+      "channel": "TikTok",
+      "current": 632,
+      "delta": 6
+    },
+    {
+      "channel": "Instagram",
+      "current": 295,
+      "delta": 3
+    }
+  ],
+  "engagement_by_channel": [
+    {
+      "channel": "Facebook",
+      "current": 13
+    },
+    {
+      "channel": "Instagram",
+      "current": 0
+    },
+    {
+      "channel": "TikTok",
+      "current": 122
+    },
+    {
+      "channel": "Google Business",
+      "current": 1373
+    }
+  ],
+  "posts_by_channel": [
+    {
+      "channel": "Facebook",
+      "current": 22
+    },
+    {
+      "channel": "Instagram",
+      "current": 20
+    },
+    {
+      "channel": "TikTok",
+      "current": 12
+    },
+    {
+      "channel": "Google Business",
+      "current": 7
+    }
+  ],
+  "views_by_channel": [
+    {
+      "channel": "Facebook",
+      "current": 464
+    },
+    {
+      "channel": "Instagram",
+      "current": 6811
+    },
+    {
+      "channel": "TikTok",
+      "current": 4498
+    },
+    {
+      "channel": "Google Business",
+      "current": 6538
+    }
+  ],
+  "facebook_groups": {
+    "groups_posted_in": {
+      "current": 0,
+      "delta": 0
+    },
+    "note": "No Facebook Group activity this week -- every metric above is a true zero, not missing data. Group posting is intentionally kept out of the Facebook channel numbers above; group-level interactions (likes, comments, shares) aren't yet exposed by the Metricool API and will populate once connected.",
+    "groups_and_posts": {
+      "groups": {
+        "current": 0,
+        "delta": 0
+      },
+      "posts": {
+        "current": 0,
+        "delta": 0
+      }
+    },
+    "interactions": {
+      "current": 0,
+      "delta": 0
+    }
+  },
+  "google_business": {
+    "posts_published": {
+      "current": 15,
+      "delta": 4
+    },
+    "post_views": {
+      "current": 0,
+      "delta": 0
+    },
+    "reach_search": {
+      "current": 5372,
+      "delta": -65
+    },
+    "reach_maps": {
+      "current": 1166,
+      "delta": -4
+    },
+    "website_clicks": {
+      "current": 563,
+      "delta": 78
+    },
+    "phone_clicks": {
+      "current": 239,
+      "delta": 43
+    },
+    "directions_clicks": {
+      "current": 571,
+      "delta": -16
+    }
+  },
+  "gbp_by_property": [
+    {
+      "name": "Lakeside/Lakeview",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 923,
+      "reach_maps": 89,
+      "website_clicks": 37,
+      "phone_clicks": 11,
+      "directions_clicks": 35
+    },
+    {
+      "name": "The Benton",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 97,
+      "reach_maps": 27,
+      "website_clicks": 29,
+      "phone_clicks": 5,
+      "directions_clicks": 22
+    },
+    {
+      "name": "The Lamar Lofts",
+      "posts_published": 2,
+      "post_views": 0,
+      "reach_search": 503,
+      "reach_maps": 56,
+      "website_clicks": 40,
+      "phone_clicks": 5,
+      "directions_clicks": 12
+    },
+    {
+      "name": "The Landings at North Ingleside",
+      "posts_published": 0,
+      "post_views": 0,
+      "reach_search": 569,
+      "reach_maps": 60,
+      "website_clicks": 46,
+      "phone_clicks": 17,
+      "directions_clicks": 16
+    },
+    {
+      "name": "The Kenzie",
+      "posts_published": 0,
+      "post_views": 0,
+      "reach_search": 307,
+      "reach_maps": 61,
+      "website_clicks": 47,
+      "phone_clicks": 12,
+      "directions_clicks": 30
+    },
+    {
+      "name": "Westminster Club",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 213,
+      "reach_maps": 44,
+      "website_clicks": 26,
+      "phone_clicks": 7,
+      "directions_clicks": 15
+    },
+    {
+      "name": "Claxton Pointe & Pecan Ridge",
+      "posts_published": 2,
+      "post_views": 0,
+      "reach_search": 454,
+      "reach_maps": 54,
+      "website_clicks": 38,
+      "phone_clicks": 15,
+      "directions_clicks": 23
+    },
+    {
+      "name": "Berry Falls",
+      "posts_published": 2,
+      "post_views": 0,
+      "reach_search": 391,
+      "reach_maps": 103,
+      "website_clicks": 44,
+      "phone_clicks": 26,
+      "directions_clicks": 24
+    },
+    {
+      "name": "Ingleside Terrace",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 284,
+      "reach_maps": 28,
+      "website_clicks": 30,
+      "phone_clicks": 9,
+      "directions_clicks": 4
+    },
+    {
+      "name": "Hills at Hoover",
+      "posts_published": 2,
+      "post_views": 0,
+      "reach_search": 247,
+      "reach_maps": 89,
+      "website_clicks": 60,
+      "phone_clicks": 30,
+      "directions_clicks": 39
+    },
+    {
+      "name": "Residences at the Overlook",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 287,
+      "reach_maps": 39,
+      "website_clicks": 54,
+      "phone_clicks": 36,
+      "directions_clicks": 15
+    },
+    {
+      "name": "Santa Fe",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 656,
+      "reach_maps": 241,
+      "website_clicks": 33,
+      "phone_clicks": 34,
+      "directions_clicks": 147
+    },
+    {
+      "name": "Villa Siena",
+      "posts_published": 1,
+      "post_views": 0,
+      "reach_search": 441,
+      "reach_maps": 275,
+      "website_clicks": 79,
+      "phone_clicks": 32,
+      "directions_clicks": 189
+    }
+  ],
+  "properties": [
+    {
+      "name": "Lakeside/Lakeview",
+      "followers": {
+        "current": 121,
+        "delta": 2
+      },
+      "posts": {
+        "current": 5
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 1,
+        "TikTok": 1,
+        "Google Business": 1
+      },
+      "engagement": {
+        "current": 72,
+        "delta": 71
+      },
+      "views": {
+        "current": 2491,
+        "delta": 1408
+      },
+      "views_channels": {
+        "Facebook": 31,
+        "Instagram": 60,
+        "TikTok": 1388,
+        "Google Business": 1012
+      },
+      "top_channel": "TikTok",
+      "note": "Instagram connection was lost mid-week (Metricool's getBrandSettings no longer lists an instagramData connection as of this run, confirmed on a Dec 24 post attempt: 'Instagram was disconnected'). One real Instagram post did publish earlier in the week (Dec 21, before the disconnect) and is counted in posts_channels, but Instagram's views/engagement contribution is carried forward unchanged from last week rather than reported as a false near-zero."
+    },
+    {
+      "name": "The Benton",
+      "followers": {
+        "current": 61,
+        "delta": 1
+      },
+      "posts": {
+        "current": 4
+      },
+      "posts_channels": {
+        "Facebook": 1,
+        "Instagram": 2,
+        "TikTok": 1
+      },
+      "engagement": {
+        "current": 2,
+        "delta": 1
+      },
+      "views": {
+        "current": 1189,
+        "delta": 144
+      },
+      "views_channels": {
+        "Facebook": 0,
+        "Instagram": 437,
+        "TikTok": 628,
+        "Google Business": 124
+      },
+      "top_channel": "TikTok"
+    },
+    {
+      "name": "The Lamar Lofts",
+      "followers": {
+        "current": 133,
+        "delta": 0
+      },
+      "posts": {
+        "current": 6
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1,
+        "Google Business": 1
+      },
+      "engagement": {
+        "current": 17,
+        "delta": 17
+      },
+      "views": {
+        "current": 1210,
+        "delta": 532
+      },
+      "views_channels": {
+        "Facebook": 2,
+        "Instagram": 325,
+        "TikTok": 324,
+        "Google Business": 559
+      },
+      "top_channel": "Google Business"
+    },
+    {
+      "name": "The Landings at North Ingleside",
+      "followers": {
+        "current": 359,
+        "delta": 0
+      },
+      "posts": {
+        "current": 5
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1
+      },
+      "engagement": {
+        "current": 9,
+        "delta": 8
+      },
+      "views": {
+        "current": 1136,
+        "delta": 335
+      },
+      "views_channels": {
+        "Facebook": 7,
+        "Instagram": 8,
+        "TikTok": 492,
+        "Google Business": 629
+      },
+      "top_channel": "Google Business"
+    },
+    {
+      "name": "The Kenzie",
+      "followers": {
+        "current": 578,
+        "delta": 3
+      },
+      "posts": {
+        "current": 5
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1
+      },
+      "engagement": {
+        "current": 0,
+        "delta": 0
+      },
+      "views": {
+        "current": 981,
+        "delta": 471
+      },
+      "views_channels": {
+        "Facebook": 48,
+        "Instagram": 374,
+        "TikTok": 191,
+        "Google Business": 368
+      },
+      "top_channel": "Instagram"
+    },
+    {
+      "name": "Westminster Club",
+      "followers": {
+        "current": 216,
+        "delta": 2
+      },
+      "posts": {
+        "current": 5
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1
+      },
+      "engagement": {
+        "current": 6,
+        "delta": 6
+      },
+      "views": {
+        "current": 669,
+        "delta": 407
+      },
+      "views_channels": {
+        "Facebook": 138,
+        "Instagram": 9,
+        "TikTok": 265,
+        "Google Business": 257
+      },
+      "top_channel": "TikTok"
+    },
+    {
+      "name": "Claxton Pointe & Pecan Ridge",
+      "followers": {
+        "current": 104,
+        "delta": 2
+      },
+      "posts": {
+        "current": 5
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1
+      },
+      "engagement": {
+        "current": 8,
+        "delta": 6
+      },
+      "views": {
+        "current": 2765,
+        "delta": 1010
+      },
+      "views_channels": {
+        "Facebook": 91,
+        "Instagram": 1813,
+        "TikTok": 353,
+        "Google Business": 508
+      },
+      "top_channel": "Instagram"
+    },
+    {
+      "name": "Berry Falls",
+      "followers": {
+        "current": 571,
+        "delta": -2
+      },
+      "posts": {
+        "current": 5
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1
+      },
+      "engagement": {
+        "current": 5,
+        "delta": 5
+      },
+      "views": {
+        "current": 1065,
+        "delta": 157
+      },
+      "views_channels": {
+        "Facebook": 36,
+        "Instagram": 197,
+        "TikTok": 338,
+        "Google Business": 494
+      },
+      "top_channel": "Google Business"
+    },
+    {
+      "name": "Ingleside Terrace",
+      "followers": {
+        "current": 99,
+        "delta": 4
+      },
+      "posts": {
+        "current": 6
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1,
+        "Google Business": 1
+      },
+      "engagement": {
+        "current": 6,
+        "delta": 3
+      },
+      "views": {
+        "current": 2060,
+        "delta": 1012
+      },
+      "views_channels": {
+        "Facebook": 18,
+        "Instagram": 1377,
+        "TikTok": 353,
+        "Google Business": 312
+      },
+      "top_channel": "Instagram"
+    },
+    {
+      "name": "Hills at Hoover",
+      "followers": {
+        "current": 83,
+        "delta": 2
+      },
+      "posts": {
+        "current": 4
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "TikTok": 1,
+        "Google Business": 1
+      },
+      "engagement": {
+        "current": 9,
+        "delta": 2
+      },
+      "views": {
+        "current": 1614,
+        "delta": -239
+      },
+      "views_channels": {
+        "Facebook": 64,
+        "Instagram": 1195,
+        "TikTok": 19,
+        "Google Business": 336
+      },
+      "top_channel": "Instagram",
+      "note": "Meta connection issues continue to block Instagram access this week (same ongoing issue as prior weeks -- no instagramData connection, IG post attempt errored 'Instagram was disconnected'). Followers/views for that channel are carried forward unchanged from last week; Facebook and TikTok are live, real data this week."
+    },
+    {
+      "name": "Residences at the Overlook",
+      "followers": {
+        "current": 54,
+        "delta": 5
+      },
+      "posts": {
+        "current": 6
+      },
+      "posts_channels": {
+        "Facebook": 2,
+        "Instagram": 2,
+        "TikTok": 1,
+        "Google Business": 1
+      },
+      "engagement": {
+        "current": 1,
+        "delta": 1
+      },
+      "views": {
+        "current": 806,
+        "delta": 266
+      },
+      "views_channels": {
+        "Facebook": 16,
+        "Instagram": 317,
+        "TikTok": 147,
+        "Google Business": 326
+      },
+      "top_channel": "Google Business"
+    },
+    {
+      "name": "Santa Fe",
+      "followers": {
+        "current": 38,
+        "delta": 0
+      },
+      "posts": {
+        "current": 1
+      },
+      "posts_channels": {
+        "Google Business": 1
+      },
+      "engagement": {
+        "current": 0,
+        "delta": 0
+      },
+      "views": {
+        "current": 1588,
+        "delta": 0
+      },
+      "views_channels": {
+        "Facebook": 0,
+        "Instagram": 691,
+        "TikTok": 0,
+        "Google Business": 897
+      },
+      "top_channel": "Google Business",
+      "note": "Metricool access to this property has been completely lost (brand entirely absent from the account / 403 Forbidden on every call) for 5+ consecutive days (since Dec 21). No real data could be pulled this week; the entire property entry is carried forward unchanged from last week with deltas zeroed out."
+    },
+    {
+      "name": "Villa Siena",
+      "followers": {
+        "current": 295,
+        "delta": 0
+      },
+      "posts": {
+        "current": 4
+      },
+      "posts_channels": {
+        "Facebook": 1,
+        "Instagram": 1,
+        "TikTok": 1,
+        "Google Business": 1
+      },
+      "engagement": {
+        "current": 0,
+        "delta": 0
+      },
+      "views": {
+        "current": 737,
+        "delta": 0
+      },
+      "views_channels": {
+        "Facebook": 13,
+        "Instagram": 8,
+        "TikTok": 0,
+        "Google Business": 716
+      },
+      "top_channel": "Google Business",
+      "note": "Metricool access to this property has been completely lost (brand entirely absent from the account / 403 Forbidden on every call) for 5+ consecutive days (since Dec 21). No real data could be pulled this week; the entire property entry is carried forward unchanged from last week with deltas zeroed out."
+    },
+    {
+      "name": "Capri Palms",
+      "followers": {
+        "current": 73,
+        "delta": 0
+      },
+      "posts": {
+        "current": 0
+      },
+      "posts_channels": {},
+      "engagement": {
+        "current": 0,
+        "delta": 0
+      },
+      "views": {
+        "current": 0,
+        "delta": 0
+      },
+      "views_channels": {
+        "Facebook": 0,
+        "TikTok": 0
+      },
+      "top_channel": "TikTok",
+      "note": "Facebook connection was lost this week (no facebookData in Metricool's brand settings, contradicting the prior Facebook-connected record). TikTok, the one remaining connected channel, showed zero change (followers flat at 42, zero posts both this week and last), so the entire property entry is carried forward unchanged."
+    }
+  ],
+  "url_tracking": {
+    "views": {
+      "current": 71,
+      "delta": 0
+    },
+    "sessions": {
+      "current": 35,
+      "delta": 0
+    },
+    "engaged_sessions": {
+      "current": 24,
+      "delta": 0
+    },
+    "tours": {
+      "current": 0,
+      "delta": 0
+    },
+    "by_property": [
+      {
+        "name": "Lakeside/Lakeview",
+        "views": 12,
+        "sessions": 5,
+        "engaged_sessions": 4,
+        "tours": 0
+      },
+      {
+        "name": "The Benton",
+        "views": 0,
+        "sessions": 0,
+        "engaged_sessions": 0,
+        "tours": 0
+      },
+      {
+        "name": "The Lamar Lofts",
+        "views": 8,
+        "sessions": 5,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "The Landings at North Ingleside",
+        "views": 10,
+        "sessions": 5,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "The Kenzie",
+        "views": 5,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "tours": 0
+      },
+      {
+        "name": "Westminster Club",
+        "views": 6,
+        "sessions": 3,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "Claxton Pointe & Pecan Ridge",
+        "views": 8,
+        "sessions": 5,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "Berry Falls",
+        "views": 6,
+        "sessions": 5,
+        "engaged_sessions": 3,
+        "tours": 0
+      },
+      {
+        "name": "Ingleside Terrace",
+        "views": 0,
+        "sessions": 0,
+        "engaged_sessions": 0,
+        "tours": 0
+      },
+      {
+        "name": "Hills at Hoover",
+        "views": 10,
+        "sessions": 2,
+        "engaged_sessions": 2,
+        "tours": 0
+      },
+      {
+        "name": "Residences at the Overlook",
+        "views": 6,
+        "sessions": 4,
+        "engaged_sessions": 2,
+        "tours": 0
+      },
+      {
+        "name": "Santa Fe",
+        "views": 0,
+        "sessions": 0,
+        "engaged_sessions": 0,
+        "tours": 0
+      },
+      {
+        "name": "Villa Siena",
+        "views": 0,
+        "sessions": 0,
+        "engaged_sessions": 0,
+        "tours": 0
+      }
+    ],
+    "note": "No new GA4 export arrived from Val this week. Carried forward unchanged from last week's reading, deltas zeroed."
+  },
+  "gmb_url_tracking": {
+    "views": {
+      "current": 1734,
+      "delta": 0
+    },
+    "sessions": {
+      "current": 648,
+      "delta": 0
+    },
+    "engaged_sessions": {
+      "current": 456,
+      "delta": 0
+    },
+    "key_events": {
+      "current": 28,
+      "delta": 0
+    },
+    "by_property": [
+      {
+        "name": "Lakeside/Lakeview",
+        "views": 20,
+        "sessions": 12,
+        "engaged_sessions": 4,
+        "key_events": 0
+      },
+      {
+        "name": "The Benton",
+        "views": 68,
+        "sessions": 28,
+        "engaged_sessions": 18,
+        "key_events": 0
+      },
+      {
+        "name": "The Lamar Lofts",
+        "views": 75,
+        "sessions": 26,
+        "engaged_sessions": 19,
+        "key_events": 2
+      },
+      {
+        "name": "The Landings at North Ingleside",
+        "views": 13,
+        "sessions": 11,
+        "engaged_sessions": 1,
+        "key_events": 0
+      },
+      {
+        "name": "The Kenzie",
+        "views": 12,
+        "sessions": 9,
+        "engaged_sessions": 1,
+        "key_events": 0
+      },
+      {
+        "name": "Westminster Club",
+        "views": 60,
+        "sessions": 24,
+        "engaged_sessions": 20,
+        "key_events": 2
+      },
+      {
+        "name": "Claxton Pointe & Pecan Ridge",
+        "views": 75,
+        "sessions": 26,
+        "engaged_sessions": 19,
+        "key_events": 2
+      },
+      {
+        "name": "Berry Falls",
+        "views": 410,
+        "sessions": 103,
+        "engaged_sessions": 84,
+        "key_events": 8
+      },
+      {
+        "name": "Ingleside Terrace",
+        "views": 211,
+        "sessions": 100,
+        "engaged_sessions": 53,
+        "key_events": 0
+      },
+      {
+        "name": "Hills at Hoover",
+        "views": 142,
+        "sessions": 59,
+        "engaged_sessions": 44,
+        "key_events": 2
+      },
+      {
+        "name": "Residences at the Overlook",
+        "views": 199,
+        "sessions": 75,
+        "engaged_sessions": 63,
+        "key_events": 6
+      },
+      {
+        "name": "Santa Fe",
+        "views": 130,
+        "sessions": 56,
+        "engaged_sessions": 40,
+        "key_events": 2
+      },
+      {
+        "name": "Villa Siena",
+        "views": 319,
+        "sessions": 119,
+        "engaged_sessions": 90,
+        "key_events": 4
+      }
+    ],
+    "note": "No new GA4 export arrived from Val this week. Carried forward unchanged from last week's reading, deltas zeroed."
+  },
+  "gbp_window_label": "Dec 3 – 10, 2026",
+  "gbp_prev_window_label": "Nov 26 – Dec 3, 2026",
+  "gbp_window": {
+    "current": {
+      "start": "2026-12-04",
+      "end": "2026-12-10"
+    },
+    "prior": {
+      "start": "2026-11-27",
+      "end": "2026-12-03"
+    }
+  }
+}
