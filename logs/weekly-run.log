@@ -615,3 +615,17 @@
 2027-01-01T13:18:39Z   [brief] slide 7 (Next steps): ok (1 'N/A' cell(s))
 2027-01-01T13:18:39Z   [brief] wrote organic-brief_2026-12-31.html
 2027-01-01T13:18:39Z === weekly build end: Detail Pack OK, Organic Brief OK ===
+2027-01-01T13:19:58Z === organic brief (GitHub Action, after weekly update): data/week-2026-12-31.json ===
+2027-01-01T13:19:58Z   [brief] this week: week-2026-12-31.json (Dec 24 – 31, 2026)
+2027-01-01T13:19:58Z   [brief] last week: week-2026-12-24.json
+2027-01-01T13:19:58Z   [brief] GBP property comparison file: NONE (property WoW shows no prior wk)
+2027-01-01T13:19:58Z   [brief] organic_links: none this week, carried forward from week-2026-12-17.json (Dec 10 – 18, 2026)
+2027-01-01T13:19:58Z   [brief] slide 1 (Top channels): ok
+2027-01-01T13:19:58Z   [brief] slide 2 (Social Scoreboard): ok
+2027-01-01T13:19:58Z   [brief] slide 3 (Social Scoreboard — views): ok
+2027-01-01T13:19:58Z   [brief] slide 4 (Google My Business): ok
+2027-01-01T13:19:58Z   [brief] slide 5 (Organic URL Tracking): ok
+2027-01-01T13:19:58Z   [brief] slide 6 (Organic URL Tracking — by property): ok
+2027-01-01T13:19:58Z   [brief] slide 7 (Next steps): ok (1 'N/A' cell(s))
+2027-01-01T13:19:58Z   [brief] wrote organic-brief_2026-12-31.html
+2027-01-01T13:20:12Z   [brief] wrote organic-brief_2026-12-31.pdf
